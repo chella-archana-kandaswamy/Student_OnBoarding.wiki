@@ -29,7 +29,13 @@ Student view:
 • Self-check-in for seminars and workshops.
 
 Use Case:
-![](https://drive.google.com/file/d/1S4po2eXgzVVUP2eEqydU_2_BAR0Q28b6/view?usp=sharing)
+https://drive.google.com/file/d/1S4po2eXgzVVUP2eEqydU_2_BAR0Q28b6/view?usp=sharing
+
+Technologies:
+Admin Portal - Node JS, Express 
+Student Application - Android API level (min-max: 27 - 29)  
+Database: MongoDB
+Push Notification: Pusher Beam
 
 Description of task performed by each team member:
 Dashboard Admin 

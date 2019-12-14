@@ -29,6 +29,40 @@ Student view:
 • Self-check-in for seminars and workshops.
 
 Use Case:
-![UseCaseDiagram](https://drive.google.com/file/d/1S4po2eXgzVVUP2eEqydU_2_BAR0Q28b6/view?usp=sharing)
+![](https://drive.google.com/file/d/1S4po2eXgzVVUP2eEqydU_2_BAR0Q28b6/view?usp=sharing)
+
+Description of task performed by each team member:
+Dashboard Admin 
+      1. API call and Backend - Sheetal Patil
+      2. Front-end - Chella Archana Kandaswamy
+Dashboard Student
+      1. API call from Android and Android UI - Chella Archana Kandaswamy 
+      2. Node API and MongoDB - Sheetal Patil
+Task Admin 
+      1. Front-end (Node) - Sheetal Patil
+      2. Back-end - Chella Archana Kandaswamy
+Task Student 
+      1. API call from Android and Android UI - Sheetal Patil
+      2. Node API and MongoDB -Chella Archana Kandaswamy
+Information Admin
+      1. Node API and MongoDB - Sheetal Patil
+Information Student
+      1. API call from Android and Android UI - Chella Archana Kandaswamy
+Workshop Admin
+      1. Node API and MongoDB - Chella Archana Kandaswamy
+Workshop Student
+      1. API call from Android and Android UI - Sheetal Patil
+Profile Student
+      1. API call from Android and Android UI- Chella Archana Kandaswamy
+      2.  Node API and MongoDB - Chella Archana Kandaswamy
+Inbox Student
+       1. Node API (Push Notification) and MongoDB - Sheetal Patil
+       2. API call from Android and Android UI- Sheetal Patil
+Verification Admin
+       1. Node API and MongoDB - Sheetal Patil
+Login Admin
+       1. Node API and MongoDB - Chella Archana Kandaswamy
+Login Student
+       1. API call from Android and Android UI- Chella Archana Kandaswamy
 
 

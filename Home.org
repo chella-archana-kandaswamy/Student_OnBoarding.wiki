@@ -35,6 +35,7 @@ var taskSchema = new Schema({
 });
 
 Description of task performed by each team member:
+
 Dashboard Admin 
       1. API call and Backend - Sheetal Patil
       2. Front-end - Chella Archana Kandaswamy
@@ -68,4 +69,5 @@ Login Admin
 Login Student
        1. API call from Android and Android UI- Chella Archana Kandaswamy
 
+Presentation Slides: https://drive.google.com/file/d/13OpTiGo5v7oUImHlbE9pd69v466Fhn66/view
 YouTube Video Link: 
